@@ -1,0 +1,103 @@
+// Base Class (Superclass)
+class RedietCafe {
+     protected String owner; // protected modifier
+
+    // Constructor
+    RedietCafe(String owner) {
+        this.owner = owner; // this keyword
+    }
+
+    public void serve() {
+        System.out.println(owner + "'s cafe serves customers.");
+    }
+
+    // final method
+    public final void cafeName() {
+        System.out.println("Cafe Name: Rediet Coffee House");
+    }
+
+    // static method
+    public static void info() {
+        System.out.println("Welcome to Rediet Coffee House.");
+    }
+}
+
+// Single Inheritance
+class Coffee extends RedietCafe {
+    Coffee(String owner) {
+        super(owner); // super()
+    }
+
+    @Override
+    public void serve() {
+        System.out.println(owner + " serves fresh coffee.");
+    }
+
+    // method hiding
+    public static void info() {
+        System.out.println("Coffee Section");
+    }
+}
+
+// Multilevel Inheritance
+class PremiumCoffee extends Coffee {
+    PremiumCoffee(String owner) {
+        super(owner);
+    }
+
+    @Override
+    public void serve() {
+        super.serve(); // super method
+        System.out.println(owner + " also serves premium coffee.");
+    }
+}
+
+// Hierarchical Inheritance
+class Dessert extends RedietCafe {
+    Dessert(String owner) {
+        super(owner);
+    }
+
+    @Override
+    public void serve() {
+        System.out.println(owner + " serves delicious desserts.");
+    }
+}
+
+// final class
+final class Cashier {
+    public void bill() {
+        System.out.println("Cashier prepares customer bill.");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        // Polymorphism
+        RedietCafe c1 = new Coffee("Rediet");
+        RedietCafe c2 = new Dessert("Rediet");
+
+        c1.serve();
+        c2.serve();
+
+        System.out.println();
+
+        PremiumCoffee p1 = new PremiumCoffee("Rediet");
+        p1.serve();
+
+        System.out.println();
+
+        p1.cafeName(); // final method
+
+        System.out.println();
+
+        RedietCafe.info();
+        Coffee.info();
+
+        System.out.println();
+
+        Cashier cash = new Cashier();
+        cash.bill();
+    }
+}
