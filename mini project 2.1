@@ -1,0 +1,118 @@
+// MINI PROJECT #2
+// Habesha Food System
+
+class Food {
+
+    protected String name;
+
+    Food(String name) {
+        this.name = name;
+    }
+
+    void show() {
+        System.out.println("Food: " + name);
+    }
+
+    final void payment() {
+        System.out.println("Payment Done");
+    }
+
+    static void app() {
+        System.out.println("Habesha Food App");
+    }
+}
+
+// SINGLE INHERITANCE
+class Injera extends Food {
+
+    Injera(String name) {
+        super(name);
+    }
+
+    @Override
+    void show() {
+        super.show();
+        System.out.println("Injera Ready");
+    }
+
+    static void app() {
+        System.out.println("Injera App");
+    }
+}
+
+// MULTILEVEL INHERITANCE
+class DoroWot extends Injera {
+
+    DoroWot(String name) {
+        super(name);
+    }
+
+    void spicy() {
+        System.out.println(super.name + " is spicy");
+    }
+}
+
+// HIERARCHICAL INHERITANCE
+class Tibs extends Food {
+
+    Tibs(String name) {
+        super(name);
+    }
+
+    @Override
+    void show() {
+        System.out.println(name + " Tibs Ready");
+    }
+}
+
+// FINAL CLASS
+final class Restaurant {
+
+    void place() {
+        System.out.println("Addis Restaurant");
+    }
+}
+
+/*
+
+MULTIPLE INHERITANCE NOT ALLOWED
+
+class A {}
+class B {}
+
+// ERROR
+// class C extends A, B {}
+
+*/
+
+// MAIN CLASS
+public class MiniProject2 {
+
+    public static void main(String[] args) {
+
+        Injera i = new Injera("Injera");
+        i.show();
+        i.payment();
+
+        System.out.println();
+
+        DoroWot d = new DoroWot("Doro Wot");
+        d.show();
+        d.spicy();
+
+        System.out.println();
+
+        Tibs t = new Tibs("Beef");
+        t.show();
+
+        System.out.println();
+
+        Food.app();
+        Injera.app();
+
+        System.out.println();
+
+        Restaurant r = new Restaurant();
+        r.place();
+    }
+}c

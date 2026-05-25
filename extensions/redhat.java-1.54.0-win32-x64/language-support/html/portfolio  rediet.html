@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rediets Portfolio</title>
+
+    <style>
+
+        header{
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav{
+            background-color: #444;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a{
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        section{
+            padding: 20px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        .project{
+            margin-bottom: 15px;
+        }
+
+        footer{
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Rediet Zekarias</h1>
+        <p>Web Developer | Student | Designer</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! I am a web developer student passionate about creating websites
+            and learning programming.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Java</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Project 1</h3>
+            <p>A simple website project.</p>
+        </div>
+
+        <div class="project">
+            <h3>Project 2</h3>
+            <p>A Java application project.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:Rdiet.Zekarias@bitscollege.edu.et">RedietZekarias@bitscollege.edu.et</a></p>
+        </section>
+        <form action="#" method="POST">
+           <div>
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <br>
+                <div>
+                    <label for="email">Your Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <br>
+                <div>
+                    <label for="message">Message Details:</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <br>
+                <button type="submit">Send Message</button> 
+        </form>
+    
+
+    <footer>
+        <p>&copy; 2026 Rediet. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
